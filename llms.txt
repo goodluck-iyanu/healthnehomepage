@@ -1,0 +1,20 @@
+# Healthne
+
+> Healthne is a healthcare technology concept prototype developed by Hoberg Digital Agency. It serves as an interactive vision demo demonstrating a simpler way to discover healthcare information, explore medicines, find healthcare services, and access essential digital health tools.
+
+- Developed by: Hoberg Digital Agency (https://hoberg.com.ng)
+- Status: Concept Prototype / In Development (Not a live medical platform)
+- Core Features:
+  - Explore Medicines: Dosage insights, active ingredients, and availability metadata.
+  - Find Healthcare Services: Clinics, pharmacies, and emergency hubs.
+  - Scan & Discover: Visual prescription and packaging identifiers.
+  - Emergency Access: Immediate priority response triggers.
+
+
+
+
+
+  User-agent: *
+Allow: /
+
+Sitemap: https://healthne.hoberg.com.ng/sitemap.xml
